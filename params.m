@@ -5,4 +5,7 @@ alpha = 0.5;       % roll-off (estimate from Fig. 3)
 span  = 64;         % filter span in symbols
 N     = 1e6;        % simulated samples at fs
 
+Ka = 1;  %rapp params  
+Psat = 1;
+
 if ~exist('is_cplx','var'), is_cplx = 0; end
