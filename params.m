@@ -9,3 +9,4 @@ Ka = 1;  %rapp params
 Psat = 1;
 
 if ~exist('is_cplx','var'), is_cplx = 0; end
+if ~exist('lam','var'), lam = 1; end
