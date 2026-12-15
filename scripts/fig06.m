@@ -1,3 +1,4 @@
+%figure 6 source tail probabilities for real and complex
 params
 thr_dB = 0:0.1:20;
 a = 10.^(thr_dB/10);
