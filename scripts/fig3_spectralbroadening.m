@@ -11,7 +11,7 @@ for c = 1:2
     lam = sqrt( Psat/(Ka^2*10^(IBO_dB/10)) / ((1+is_cplx)/ovs) );
 
     out = sim('model');
-    y   = out.y(span*ovs+1:end);    
+    y = out.ls(span*ovs+1:end);
 
     % input PSD
     [Pin, f] = pwelch(y, hann(1024), 512, 1024, fs, 'centered');
