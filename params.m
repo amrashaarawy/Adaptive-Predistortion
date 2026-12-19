@@ -12,3 +12,7 @@ if ~exist('is_cplx','var'), is_cplx = 0; end
 if ~exist('lam','var'), lam = 1; end
 
 s_rapp = 3;
+
+if ~exist('N_pwl','var'), N_pwl = 32; end    % N+1 ordinates
+if ~exist('K','var'), K = sqrt(0.977); end
+xmax = 1;                                     %clipper threshold
